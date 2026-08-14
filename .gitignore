@@ -1,0 +1,30 @@
+# --- Node / React (frontend) ---
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# --- .NET (backend / companion-agent) ---
+bin/
+obj/
+*.user
+.vs/
+
+# --- Env / secrets ---
+.env
+.env.*
+appsettings.*.local.json
+# Local overrides live here (real connection strings, keys). appsettings.json keeps
+# placeholders only, so a secret can never reach the repo by editing the wrong file.
+appsettings.Development.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Claude Code local settings ---
+.claude/

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/Codemply.Api/Codemply.Api.csproj" />
+  </Folder>
+  <Folder Name="/companion-agent/">
+    <Project Path="companion-agent/Codemply.CompanionAgent/Codemply.CompanionAgent.csproj" />
+  </Folder>
+</Solution>

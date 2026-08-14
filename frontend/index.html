@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="A hands-on AI tutor that builds you a real curriculum, sets tasks in your own codebase, and checks that you understood them."
+    />
+    <meta name="theme-color" content="#f7f8f8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#212327" media="(prefers-color-scheme: dark)" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <title>Codemply — learn by building</title>
+    <script>
+      // Runs before first paint so a dark-theme user never sees a white flash.
+      ;(() => {
+        const stored = localStorage.getItem('codemply.theme')
+        const dark =
+          stored === 'dark' ||
+          ((!stored || stored === 'system') &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.classList.toggle('dark', dark)
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

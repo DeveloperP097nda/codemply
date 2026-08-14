@@ -1,0 +1,6 @@
+@Codemply.Api_HostAddress = http://localhost:5293
+
+GET {{Codemply.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
